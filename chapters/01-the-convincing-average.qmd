@@ -64,6 +64,20 @@ There is a second, quieter version of the same trap. You catch the tool's errors
 The most dangerous output is not the obvious mistake. It is the one that sounds completely right. Polish is part of the product. It tells you nothing about accuracy.
 :::
 
+## The cost lands on someone else
+
+Vibe professionalism feels free to the person doing it. The bill goes to whoever opens the document.
+
+Researchers have a name for this: **workslop**. It is work that looks finished and hands the real thinking to the reader. <!-- CHECK: "workslop", BetterUp Labs and the Stanford Social Media Lab, September 2025; note the survey is vendor-sponsored --> A colleague receives a polished ten-page analysis. They cannot tell which parts were checked, so they check all of it, or they trust all of it. The first costs them an afternoon. The second costs the firm later.
+
+There is a longer-term cost too. When readers cannot tell careful work from fluent filler, they start to discount everything. Your properly checked report gets the same tired skim as the one somebody generated on the train. Unchecked work wastes the reader's time and it also lowers the price of everyone else's care.
+
+This is why "AI slop" has become an insult, and why the insult often misses. People throw it at anything a model touched. The real fault is narrower: work nobody checked, sent to someone who has to deal with it. A person can produce that with no AI at all, and a person can use AI all day without producing any.
+
+The fix is cheap, and Part 4 builds it into delivery. Say what you checked and what you did not. Label a rough draft as a rough draft. Before you send anything, ask whether it is worth the reader's attention. Chapter 9 adds the accounting rule that goes with it: count the checking as effort, including the checking you have pushed onto other people.
+
+Polish used to be a sign that someone had taken care. It is now the starting point for everyone, which is the "convincing average" of this chapter's title. What tells work apart from here is whether a person can stand behind it. *Conversation, Not Delegation* takes up the argument about who gets called a producer of slop, and why, in its chapter "Staying Critical".
+
 ## Your pass first
 
 The first habit costs five minutes and protects everything after it. Before you give a task that matters to AI, do a rough pass yourself.
